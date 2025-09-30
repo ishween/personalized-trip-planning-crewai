@@ -1,0 +1,6 @@
+crewai[tools]
+langchain-openai
+langchain-community
+python-dotenv
+requests
+beautifulsoup4
